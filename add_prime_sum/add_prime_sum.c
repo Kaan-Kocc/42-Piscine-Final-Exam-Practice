@@ -67,7 +67,6 @@ int is_prime(int nb)
 int main(int argc, char **argv)
 {
 	int ournumber;
-	int i = 0;
 	int total = 0;
 	if(argc == 2)
 	{

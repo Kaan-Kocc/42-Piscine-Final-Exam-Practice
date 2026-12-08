@@ -8,7 +8,7 @@ int main(int argc, char **argv)
 
     f = 0;
     i = 1;
-    if(argc >= 1)
+    if(argc > 1)
     {
         while(argv[i])
         {

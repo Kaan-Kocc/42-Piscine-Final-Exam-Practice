@@ -8,13 +8,13 @@ char    *ft_strrev(char *str)
         i++;
     }
     i--;
-    while(i < j)
+    while(j < i)
     {
         temp = str[i];
 		str[i] = str[j];
 		str[j] = temp;
-		i++;
-		j--;
+		i--;
+		j++;
     }
     return(str);
 }
