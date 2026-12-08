@@ -28,7 +28,7 @@ The Piscine ends with a timed final exam. You get exercises one at a time, solve
 Each exercise lives in its own folder, named after the exercise:
 
 ```
-42-Piscine-Last-Exam-Practice/
+42-Piscine-Final-Exam-Practice/
 ├── hello/
 │   └── hello.c
 ├── ft_strlen/
