@@ -19,14 +19,14 @@ The Piscine ends with a timed final exam. You get exercises one at a time, solve
 
 ## Contents
 
-| Level | Exercises |
-|:---|:---:|
-| [Level 0](#level-0) | 11 |
-| [Level 1](#level-1) | 11 |
-| [Level 2](#level-2) | 16 |
-| [Level 3](#level-3) | 14 |
-| [Level 4](#level-4) | 10 |
-| [Level 5](#level-5) | 5 |
+| Level | Folder | Exercises |
+|:---|:---|:---:|
+| [Level 0](#level-0) | [`level_0`](level_0) | 11 |
+| [Level 1](#level-1) | [`level_1`](level_1) | 11 |
+| [Level 2](#level-2) | [`level_2`](level_2) | 16 |
+| [Level 3](#level-3) | [`level_3`](level_3) | 14 |
+| [Level 4](#level-4) | [`level_4`](level_4) | 10 |
+| [Level 5](#level-5) | [`level_5`](level_5) | 5 |
 
 Exercise pools change a little between campuses and exam sessions, so the levels are a guide rather than a fixed list.
 
