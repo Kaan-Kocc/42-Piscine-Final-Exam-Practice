@@ -32,16 +32,23 @@ Exercise pools change a little between campuses and exam sessions, so the levels
 
 ## Repository Structure
 
-Each exercise lives in its own folder, named after the exercise. The list exercises also include the header the exam provides:
+Exercises are grouped by level, and each one lives in its own folder, named after the exercise. The list exercises also include the header the exam provides:
 
 ```
 42-Piscine-Final-Exam-Practice/
-├── hello/
-│   └── hello.c
-├── ft_list_size/
-│   ├── ft_list.h
-│   └── ft_list_size.c
-└── ...
+├── level_0/
+│   ├── hello/
+│   │   └── hello.c
+│   └── ...
+├── level_1/
+├── level_2/
+├── level_3/
+│   ├── ft_list_size/
+│   │   ├── ft_list.h
+│   │   └── ft_list_size.c
+│   └── ...
+├── level_4/
+└── level_5/
 ```
 
 ## Build & Test
