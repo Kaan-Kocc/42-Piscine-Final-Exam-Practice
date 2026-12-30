@@ -56,14 +56,14 @@ Exercises are grouped by level, and each one lives in its own folder, named afte
 Programs compile on their own:
 
 ```sh
-gcc -Wall -Wextra -Werror first_word/first_word.c -o first_word
+gcc -Wall -Wextra -Werror level_1/first_word/first_word.c -o first_word
 ./first_word "  hello world"
 ```
 
 Function exercises need your own `main`:
 
 ```sh
-gcc -Wall -Wextra -Werror main.c ft_strlen/ft_strlen.c -o test
+gcc -Wall -Wextra -Werror main.c level_1/ft_strlen/ft_strlen.c -o test
 ./test
 ```
 
